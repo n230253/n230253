@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Jasmin | My Portfolio</title>
+
+    <!-- Connect CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Connect JavaScript -->
+    <script src="js/script.js" defer> </script>
+</head>
+
+<body>
+
+    <!-- NAVIGATION BAR -->
+    <header>
+        <nav class="navbar">
+
+            <h2 class="logo">Jasmin.</h2>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <div>
+                <button id="themeBtn">Dark</button>
+                <button id="menuBtn">☰</button>
+            </div>
+
+        </nav>
+    </header>
+
+
+    <!-- HOME SECTION -->
+    <section id="home" class="hero">
+
+        <div class="hero-text">
+
+            <h1>
+                <span id="greeting">Hello</span>, I am Jasmin
+            </h1>
+
+            <p>
+                A Curious Mind Exploring The World Of
+                Computer Science And Technology.
+            </p>
+
+            <p>
+                I am a Computer Science Engineering Student.
+                I love exploring new technologies, solving
+                problems and turning ideas into reality.
+            </p>
+
+            <a href="#projects" class="btn">View Projects</a>
+
+            <a href="#contact" class="btn">Contact Me</a>
+
+        </div>
+
+        <div class="profile">
+            <div class="photo-placeholder" id="photoPlaceholder">
+                JS
+            </div>
+        </div>
+
+    </section>
+
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="section">
+
+        <h2>About Me</h2>
+
+        <p>
+            I am Jasmin, a Computer Science Engineering student.
+            I am passionate about programming, Artificial
+            Intelligence, Quantum Computing and Web Development.
+
+            I enjoy learning new technologies, developing
+            creative ideas and solving real-world problems.
+        </p>
+
+        <div class="hobbies">
+            <span>Coding</span>
+            <span>Music</span>
+            <span>Research</span>
+            <span>Learning</span>
+        </div>
+
+    </section>
+
+
+    <!-- EDUCATION SECTION -->
+    <section id="education" class="section">
+
+        <h2>Education</h2>
+
+        <table>
+
+            <caption>My Educational Details</caption>
+
+            <thead>
+                <tr>
+                    <th>Course</th>
+                    <th>Institute</th>
+                    <th>Year</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <tr>
+                    <td>B.Tech CSE</td>
+                    <td>RGUKT</td>
+                    <td>2025 - 2029</td>
+                </tr>
+
+                <tr>
+                    <td>Intermediate</td>
+                    <td>RGUKT</td>
+                    <td>2023 - 2025</td>
+                </tr>
+
+                <tr>
+                    <td>SSC</td>
+                    <td>N.B.Z.P HIGH SCHOOL</td>
+                    <td>2023</td>
+                </tr>
+            </tbody>
+
+        </table>
+
+    </section>
+
+
+    <!-- SKILLS SECTION -->
+    <section id="skills" class="section">
+
+        <h2>My Skills</h2>
+
+        <div class="skills">
+
+            <div>HTML</div>
+            <div>CSS</div>
+            <div>JavaScript</div>
+            <div>C Programming</div>
+            <div>Python</div>
+            <div>SQL</div>
+
+        </div>
+
+    </section>
+
+
+    <!-- PROJECTS SECTION -->
+    <section id="projects" class="section">
+
+        <h2>My Projects</h2>
+
+        <div class="projects">
+
+            <div class="project-card">
+                <div class="project-image">BloodLink</div>
+                <h3>BloodLink</h3>
+                <p>
+                    A platform that connects blood donors
+                    with patients who need blood.
+                </p>
+                <a href="#">View Project</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">Quantum</div>
+                <h3>Quantum Machine Learning</h3>
+                <p>
+                    Exploring quantum computing and
+                    machine learning concepts.
+                </p>
+                <a href="#">View Project</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">Portfolio</div>
+                <h3>Personal Portfolio</h3>
+                <p>
+                    A responsive personal website built
+                    using HTML, CSS and JavaScript.
+                </p>
+                <a href="#">View Project</a>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="section">
+
+        <h2>Contact Me</h2>
+
+        <div class="contact-container">
+
+            <form id="contactForm">
+
+                <input
+                    type="text"
+                    id="name"
+                    placeholder="Your Name"
+                    required>
+
+                <input
+                    type="email"
+                    id="email"
+                    placeholder="Your Email"
+                    required>
+
+                <textarea
+                    id="message"
+                    placeholder="Your Message"
+                    required></textarea>
+
+                <button type="submit" class="btn">
+                    Send
+                </button>
+
+                <p id="formMessage"></p>
+
+            </form>
+
+            <div class="map">
+                <p>Campus Location / Map</p>
+            </div>
+
+        </div>
+
+        <div class="social-links">
+            <a href="https://github.com/">GitHub</a>
+            <a href="https://linkedin.com/">LinkedIn</a>
+            <a href="mailto:your-email@example.com">Email</a>
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <p>
+            © <span id="year"></span> Jasmin | Personal Portfolio
+        </p>
+
+        <a href="#home">Back to top ↑</a>
+
+    </footer>
+
+</body>
+</html>
