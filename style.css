@@ -375,3 +375,32 @@ footer a {
         gap: 10px;
     }
 }
+.map {
+    width: 100%;
+    height: 300px;
+    border-radius: 12px;
+    overflow: hidden;
+    margin-top: 20px;
+}
+
+.map iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+/* Profile Photo */
+
+.profile {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.profile-photo {
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid lightblue;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+}
